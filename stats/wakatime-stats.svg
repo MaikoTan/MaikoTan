@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="136.431"
+            width="137.96550000000002"
             height="8"
             fill="#41b883"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="136.431"
+            x="137.96550000000002"
             y="0"
-            width="95.976"
+            width="97.65"
             height="8"
             fill="#858585"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="232.407"
+            x="235.61550000000003"
             y="0"
-            width="62.868"
+            width="63.426"
             height="8"
             fill="#3178c6"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="295.27500000000003"
+            x="299.04150000000004"
             y="0"
-            width="44.082"
+            width="43.384499999999996"
             height="8"
             fill="#858585"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="339.357"
+            x="342.42600000000004"
             y="0"
-            width="30.225"
+            width="30.596999999999998"
             height="8"
             fill="#3572A5"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="369.58200000000005"
+            x="373.023"
             y="0"
-            width="29.109"
+            width="29.155499999999996"
             height="8"
             fill="#7e7eff"
           />
@@ -196,9 +196,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="398.69100000000003"
+            x="402.17850000000004"
             y="0"
-            width="27.714000000000002"
+            width="28.039500000000004"
             height="8"
             fill="#083fa1"
           />
@@ -206,9 +206,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="426.40500000000003"
+            x="430.2180000000001"
             y="0"
-            width="15.0195"
+            width="15.205499999999999"
             height="8"
             fill="#dea584"
           />
@@ -216,9 +216,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="441.4245"
+            x="445.42350000000005"
             y="0"
-            width="12.136499999999998"
+            width="12.2295"
             height="8"
             fill="#292929"
           />
@@ -226,9 +226,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="453.56100000000004"
+            x="457.653"
             y="0"
-            width="9.439499999999999"
+            width="9.532499999999999"
             height="8"
             fill="#f1e05a"
           />
@@ -244,21 +244,21 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 292 hrs 35 mins
+        Other - 294 hrs 28 mins
       </text>
     </g>
   
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 191 hrs 30 mins
+        TypeScript - 191 hrs 13 mins
       </text>
     </g>
   
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue.js - 134 hrs 20 mins
+        Vue.js - 130 hrs 50 mins
       </text>
     </g>
   
@@ -272,7 +272,7 @@
     <g transform="translate(230, 75)">
       <circle cx="5" cy="6" r="5" fill="#7e7eff" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Nix - 88 hrs 42 mins
+        Nix - 87 hrs 52 mins
       </text>
     </g>
   
